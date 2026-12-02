@@ -47,3 +47,53 @@ for i in range(len(str(abs(n)))):
 
 print("Sum:", total)
 
+# Revers a Number
+
+n = int(input("Enter a number: "))
+reverse = 0
+
+for i in range(len(str(abs(n)))):
+    digit = n % 10
+    reverse = reverse * 10 + digit
+    n //= 10
+
+print("Reverse:", reverse)
+
+# Prime Number
+
+n = int(input("Enter a number: "))
+is_prime = True
+
+if n <= 1:
+    is_prime = False
+else:
+    for i in range(2, n):
+        if n % i == 0:
+            is_prime = False
+            break
+
+if is_prime:
+    print("Prime Number")
+else:
+    print("Not a Prime Number")
+    
+# Prime Nubers In Range 
+
+start = int(input("Enter start: "))
+end = int(input("Enter end: "))
+
+for n in range(start, end + 1):
+    is_prime = True
+
+    if n <= 1:
+        is_prime = False
+    else:
+        for i in range(2, n):
+            if n % i == 0:
+                is_prime = False
+                break
+
+    if is_prime:
+        print(n, end=" ")
+        
+            
